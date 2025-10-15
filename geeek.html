@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rural Women Entrepreneurship Support</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .success-story {
+            background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);
+        }
+        .resource-card {
+            background: linear-gradient(45deg, #4facfe 0%, #00f2fe 100%);
+        }
+        .workshop-card {
+            background: linear-gradient(45deg, #43e97b 0%, #38f9d7 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-6">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
+                        <span class="text-2xl">🌾</span>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-bold">Rural Women Entrepreneurs</h1>
+                        <p class="text-purple-200">Empowering Dreams, Building Futures</p>
+                    </div>
+                </div>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="#resources" class="hover:text-purple-200 transition-colors">Resources</a>
+                    <a href="#workshops" class="hover:text-purple-200 transition-colors">Workshops</a>
+                    <a href="#network" class="hover:text-purple-200 transition-colors">Network</a>
+                    <a href="#stories" class="hover:text-purple-200 transition-colors">Success Stories</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-gray-800 mb-6">Transform Your Ideas Into Thriving Businesses</h2>
+            <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">Join thousands of rural women entrepreneurs who are building successful businesses with our comprehensive support system, mentorship, and resources.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button onclick="showBusinessPlan()" class="bg-purple-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-purple-700 transition-colors">
+                    Start Your Business Plan
+                </button>
+                <button onclick="showMentorship()" class="border-2 border-purple-600 text-purple-600 px-8 py-3 rounded-lg font-semibold hover:bg-purple-50 transition-colors">
+                    Find a Mentor
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="py-12 bg-purple-50">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="text-3xl font-bold text-purple-600 mb-2">2,500+</div>
+                    <div class="text-gray-600">Women Supported</div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="text-3xl font-bold text-green-600 mb-2">85%</div>
+                    <div class="text-gray-600">Success Rate</div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="text-3xl font-bold text-blue-600 mb-2">150+</div>
+                    <div class="text-gray-600">Workshops Held</div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="text-3xl font-bold text-pink-600 mb-2">$2M+</div>
+                    <div class="text-gray-600">Funding Secured</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center text-gray-800 mb-12">Essential Resources</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="resource-card text-white p-8 rounded-xl card-hover cursor-pointer" onclick="showResource('business-plan')">
+                    <div class="text-4xl mb-4">📋</div>
+                    <h4 class="text-xl font-bold mb-3">Business Plan Templates</h4>
+                    <p class="opacity-90">Step-by-step guides and templates to create professional business plans tailored for rural businesses.</p>
+                </div>
+                <div class="bg-gradient-to-br from-orange-400 to-pink-500 text-white p-8 rounded-xl card-hover cursor-pointer" onclick="showResource('funding')">
+                    <div class="text-4xl mb-4">💰</div>
+                    <h4 class="text-xl font-bold mb-3">Funding Opportunities</h4>
+                    <p class="opacity-90">Access grants, microloans, and investment opportunities specifically for women entrepreneurs.</p>
+                </div>
+                <div class="bg-gradient-to-br from-green-400 to-blue-500 text-white p-8 rounded-xl card-hover cursor-pointer" onclick="showResource('marketing')">
+                    <div class="text-4xl mb-4">📱</div>
+                    <h4 class="text-xl font-bold mb-3">Digital Marketing Tools</h4>
+                    <p class="opacity-90">Learn to market your business online with social media, websites, and e-commerce platforms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workshops Section -->
+    <section id="workshops" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center text-gray-800 mb-12">Upcoming Workshops</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md card-hover">
+                    <div class="workshop-card text-white p-4 rounded-lg mb-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl">🌱</span>
+                            <span class="text-sm font-semibold">Dec 15, 2024</span>
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">Sustainable Agriculture Business</h4>
+                    <p class="text-gray-600 mb-4">Learn to start and scale organic farming and sustainable agriculture ventures.</p>
+                    <button onclick="registerWorkshop('agriculture')" class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition-colors">
+                        Register Now
+                    </button>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md card-hover">
+                    <div class="bg-gradient-to-r from-purple-500 to-pink-500 text-white p-4 rounded-lg mb-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl">🧵</span>
+                            <span class="text-sm font-semibold">Dec 22, 2024</span>
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">Handicrafts & Artisan Business</h4>
+                    <p class="text-gray-600 mb-4">Turn your crafting skills into a profitable online and offline business.</p>
+                    <button onclick="registerWorkshop('handicrafts')" class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition-colors">
+                        Register Now
+                    </button>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md card-hover">
+                    <div class="bg-gradient-to-r from-blue-500 to-teal-500 text-white p-4 rounded-lg mb-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl">💻</span>
+                            <span class="text-sm font-semibold">Jan 5, 2025</span>
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">Digital Literacy & E-commerce</h4>
+                    <p class="text-gray-600 mb-4">Master online selling platforms and digital payment systems.</p>
+                    <button onclick="registerWorkshop('digital')" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Register Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section id="stories" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center text-gray-800 mb-12">Success Stories</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="success-story text-white p-8 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-2xl mr-4">👩‍🌾</div>
+                        <div>
+                            <h4 class="text-xl font-bold">Priya Sharma</h4>
+                            <p class="opacity-90">Organic Vegetable Farm</p>
+                        </div>
+                    </div>
+                    <p class="opacity-95 mb-4">"Started with just 2 acres and now supply to 15 restaurants in the city. The business plan template and mentorship helped me secure a ₹5 lakh loan."</p>
+                    <div class="text-sm opacity-80">Revenue: ₹8 lakhs/year • Employees: 6</div>
+                </div>
+                <div class="bg-gradient-to-br from-teal-400 to-blue-500 text-white p-8 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-2xl mr-4">👩‍🎨</div>
+                        <div>
+                            <h4 class="text-xl font-bold">Meera Patel</h4>
+                            <p class="opacity-90">Handloom Textiles</p>
+                        </div>
+                    </div>
+                    <p class="opacity-95 mb-4">"My traditional weaving skills now reach customers worldwide through e-commerce. The digital marketing workshop was a game-changer."</p>
+                    <div class="text-sm opacity-80">Revenue: ₹12 lakhs/year • International Orders: 40%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Networking Section -->
+    <section id="network" class="py-16 bg-purple-50">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center text-gray-800 mb-12">Connect & Network</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md">
+                    <h4 class="text-2xl font-bold mb-4 text-purple-600">Find Your Mentor</h4>
+                    <p class="text-gray-600 mb-6">Connect with experienced women entrepreneurs who can guide your journey.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center p-4 bg-purple-50 rounded-lg">
+                            <div class="w-12 h-12 bg-purple-200 rounded-full flex items-center justify-center text-xl mr-4">👩‍💼</div>
+                            <div>
+                                <div class="font-semibold">Dr. Anjali Gupta</div>
+                                <div class="text-sm text-gray-600">Agriculture & Food Processing</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center p-4 bg-purple-50 rounded-lg">
+                            <div class="w-12 h-12 bg-purple-200 rounded-full flex items-center justify-center text-xl mr-4">👩‍🏭</div>
+                            <div>
+                                <div class="font-semibold">Sunita Reddy</div>
+                                <div class="text-sm text-gray-600">Handicrafts & Export</div>
+                            </div>
+                        </div>
+                    </div>
+                    <button onclick="showMentorship()" class="w-full mt-6 bg-purple-600 text-white py-3 rounded-lg hover:bg-purple-700 transition-colors">
+                        Browse All Mentors
+                    </button>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md">
+                    <h4 class="text-2xl font-bold mb-4 text-blue-600">Community Forum</h4>
+                    <p class="text-gray-600 mb-6">Join discussions, ask questions, and share experiences with fellow entrepreneurs.</p>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-blue-50 rounded-lg">
+                            <div class="font-semibold text-sm text-blue-600">💬 Recent Discussion</div>
+                            <div class="text-sm mt-1">"Best practices for organic certification process"</div>
+                            <div class="text-xs text-gray-500 mt-2">12 replies • 2 hours ago</div>
+                        </div>
+                        <div class="p-4 bg-blue-50 rounded-lg">
+                            <div class="font-semibold text-sm text-blue-600">❓ Question</div>
+                            <div class="text-sm mt-1">"How to price handmade products competitively?"</div>
+                            <div class="text-xs text-gray-500 mt-2">8 replies • 5 hours ago</div>
+                        </div>
+                    </div>
+                    <button onclick="showForum()" class="w-full mt-6 bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition-colors">
+                        Join Community
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Plan Tool -->
+    <div id="businessPlanModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="bg-white p-8 rounded-xl max-w-2xl w-full mx-4 max-h-[90%] overflow-y-auto">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-2xl font-bold text-gray-800">Business Plan Builder</h3>
+                <button onclick="closeModal('businessPlanModal')" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+            </div>
+            <div class="space-y-6">
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Business Name</label>
+                    <input type="text" id="businessName" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Enter your business name">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Business Type</label>
+                    <select id="businessType" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                        <option value="">Select business type</option>
+                        <option value="agriculture">Agriculture & Farming</option>
+                        <option value="handicrafts">Handicrafts & Artisan</option>
+                        <option value="food">Food Processing</option>
+                        <option value="textiles">Textiles & Garments</option>
+                        <option value="services">Services</option>
+                        <option value="retail">Retail & Trading</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Initial Investment (₹)</label>
+                    <input type="number" id="investment" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="50000">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Business Description</label>
+                    <textarea id="businessDesc" rows="4" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Describe your business idea..."></textarea>
+                </div>
+                <button onclick="generateBusinessPlan()" class="w-full bg-purple-600 text-white py-3 rounded-lg hover:bg-purple-700 transition-colors font-semibold">
+                    Generate Business Plan
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Generated Business Plan -->
+    <div id="generatedPlanModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="bg-white p-8 rounded-xl max-w-4xl w-full mx-4 max-h-[90%] overflow-y-auto">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-2xl font-bold text-gray-800">Your Business Plan</h3>
+                <button onclick="closeModal('generatedPlanModal')" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+            </div>
+            <div id="businessPlanContent" class="space-y-6"></div>
+            <div class="mt-8 flex gap-4">
+                <button onclick="downloadPlan()" class="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 transition-colors">
+                    Download PDF
+                </button>
+                <button onclick="shareWithMentor()" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors">
+                    Share with Mentor
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center">
+                            <span class="text-xl">🌾</span>
+                        </div>
+                        <span class="text-xl font-bold">Rural Women Entrepreneurs</span>
+                    </div>
+                    <p class="text-purple-200">Empowering rural women to build successful businesses and transform their communities.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Resources</h4>
+                    <ul class="space-y-2 text-purple-200">
+                        <li><a href="#" class="hover:text-white transition-colors">Business Templates</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Funding Guide</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Marketing Tools</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Legal Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-purple-200">
+                        <li><a href="#" class="hover:text-white transition-colors">Help Center</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Community Forum</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Mentorship</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-white bg-opacity-20 rounded-full flex items-center justify-center hover:bg-opacity-30 transition-colors">📘</a>
+                        <a href="#" class="w-10 h-10 bg-white bg-opacity-20 rounded-full flex items-center justify-center hover:bg-opacity-30 transition-colors">📱</a>
+                        <a href="#" class="w-10 h-10 bg-white bg-opacity-20 rounded-full flex items-center justify-center hover:bg-opacity-30 transition-colors">📧</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-purple-400 mt-8 pt-8 text-center text-purple-200">
+                <p>&copy; 2024 Rural Women Entrepreneurship Support. Empowering dreams, building futures.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showBusinessPlan() {
+            document.getElementById('businessPlanModal').classList.remove('hidden');
+            document.getElementById('businessPlanModal').classList.add('flex');
+        }
+
+        function showMentorship() {
+            alert('🌟 Mentorship Program\n\nConnect with experienced women entrepreneurs who will guide you through:\n\n• Business strategy development\n• Market analysis and planning\n• Financial management\n• Networking opportunities\n• Personal growth and confidence building\n\nOur mentors have helped over 2,000 women start successful businesses!');
+        }
+
+        function showResource(type) {
+            const resources = {
+                'business-plan': '📋 Business Plan Resources\n\n• Step-by-step business plan templates\n• Financial projection worksheets\n• Market research guides\n• Competitive analysis tools\n• Pitch deck templates\n• Legal structure guidance',
+                'funding': '💰 Funding Opportunities\n\n• Government schemes for women entrepreneurs\n• Microfinance institutions\n• Angel investor networks\n• Crowdfunding platforms\n• Bank loan programs\n• Grant applications assistance',
+                'marketing': '📱 Digital Marketing Tools\n\n• Social media marketing guides\n• Website building tutorials\n• E-commerce platform setup\n• Content creation templates\n• SEO optimization tips\n• Online advertising strategies'
+            };
+            alert(resources[type]);
+        }
+
+        function registerWorkshop(type) {
+            const workshops = {
+                'agriculture': 'Sustainable Agriculture Business Workshop',
+                'handicrafts': 'Handicrafts & Artisan Business Workshop',
+                'digital': 'Digital Literacy & E-commerce Workshop'
+            };
+            alert(`✅ Registration Successful!\n\nYou've registered for: ${workshops[type]}\n\nWhat's included:\n• Live interactive sessions\n• Practical exercises\n• Resource materials\n• Certificate of completion\n• Networking opportunities\n\nYou'll receive a confirmation email with workshop details and joining instructions.`);
+        }
+
+        function showForum() {
+            alert('💬 Community Forum\n\nJoin our vibrant community of 2,500+ rural women entrepreneurs!\n\n• Ask questions and get expert answers\n• Share your success stories\n• Find business partners\n• Get feedback on your ideas\n• Access exclusive resources\n• Participate in monthly challenges\n\nCreate your profile to start connecting!');
+        }
+
+        function generateBusinessPlan() {
+            const name = document.getElementById('businessName').value;
+            const type = document.getElementById('businessType').value;
+            const investment = document.getElementById('investment').value;
+            const description = document.getElementById('businessDesc').value;
+
+            if (!name || !type || !investment || !description) {
+                alert('Please fill in all fields to generate your business plan.');
+                return;
+            }
+
+            const businessTypes = {
+                'agriculture': 'Agriculture & Farming',
+                'handicrafts': 'Handicrafts & Artisan',
+                'food': 'Food Processing',
+                'textiles': 'Textiles & Garments',
+                'services': 'Services',
+                'retail': 'Retail & Trading'
+            };
+
+            const planContent = `
+                <div class="bg-gradient-to-r from-purple-600 to-blue-600 text-white p-6 rounded-lg mb-6">
+                    <h2 class="text-3xl font-bold mb-2">${name}</h2>
+                    <p class="text-purple-100">${businessTypes[type]} Business Plan</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                    <div class="bg-blue-50 p-4 rounded-lg">
+                        <h3 class="font-bold text-blue-800 mb-2">Initial Investment</h3>
+                        <p class="text-2xl font-bold text-blue-600">₹${parseInt(investment).toLocaleString()}</p>
+                    </div>
+                    <div class="bg-green-50 p-4 rounded-lg">
+                        <h3 class="font-bold text-green-800 mb-2">Projected Monthly Revenue</h3>
+                        <p class="text-2xl font-bold text-green-600">₹${Math.round(investment * 0.3).toLocaleString()}</p>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Business Overview</h3>
+                        <p class="text-gray-600 bg-gray-50 p-4 rounded-lg">${description}</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Market Analysis</h3>
+                        <div class="bg-yellow-50 p-4 rounded-lg">
+                            <p class="text-gray-700">The ${businessTypes[type].toLowerCase()} sector shows strong growth potential in rural markets. Key opportunities include:</p>
+                            <ul class="list-disc list-inside mt-2 text-gray-600">
+                                <li>Growing demand for authentic, locally-made products</li>
+                                <li>Government support through various schemes</li>
+                                <li>Increasing online market penetration</li>
+                                <li>Export opportunities for quality products</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Financial Projections (First Year)</h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full border-collapse border border-gray-300">
+                                <thead class="bg-purple-100">
+                                    <tr>
+                                        <th class="border border-gray-300 p-2 text-left">Month</th>
+                                        <th class="border border-gray-300 p-2 text-left">Revenue</th>
+                                        <th class="border border-gray-300 p-2 text-left">Expenses</th>
+                                        <th class="border border-gray-300 p-2 text-left">Profit</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="border border-gray-300 p-2">Month 1-3</td>
+                                        <td class="border border-gray-300 p-2">₹${Math.round(investment * 0.1).toLocaleString()}</td>
+                                        <td class="border border-gray-300 p-2">₹${Math.round(investment * 0.15).toLocaleString()}</td>
+                                        <td class="border border-gray-300 p-2 text-red-600">-₹${Math.round(investment * 0.05).toLocaleString()}</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="border border-gray-300 p-2">Month 4-6</td>
+                                        <td class="border border-gray-300 p-2">₹${Math.round(investment * 0.2).toLocaleString()}</td>
+                                        <td class="border border-gray-300 p-2">₹${Math.round(investment * 0.12).toLocaleString()}</td>
+                                        <td class="border border-gray-300 p-2 text-green-600">₹${Math.round(investment * 0.08).toLocaleString()}</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="border border-gray-300 p-2">Month 7-12</td>
+                                        <td class="border border-gray-300 p-2">₹${Math.round(investment * 0.3).toLocaleString()}</td>
+                                        <td class="border border-gray-300 p-2">₹${Math.round(investment * 0.15).toLocaleString()}</td>
+                                        <td class="border border-gray-300 p-2 text-green-600">₹${Math.round(investment * 0.15).toLocaleString()}</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Next Steps</h3>
+                        <div class="bg-green-50 p-4 rounded-lg">
+                            <ol class="list-decimal list-inside space-y-2 text-gray-700">
+                                <li>Register your business and obtain necessary licenses</li>
+                                <li>Set up your workspace and purchase initial inventory</li>
+                                <li>Create your brand identity and marketing materials</li>
+                                <li>Build your online presence (website, social media)</li>
+                                <li>Connect with suppliers and establish partnerships</li>
+                                <li>Launch with a soft opening to gather feedback</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('businessPlanContent').innerHTML = planContent;
+            closeModal('businessPlanModal');
+            document.getElementById('generatedPlanModal').classList.remove('hidden');
+            document.getElementById('generatedPlanModal').classList.add('flex');
+        }
+
+        function downloadPlan() {
+            alert('📄 Business Plan Download\n\nYour comprehensive business plan is being prepared for download!\n\nThe PDF will include:\n• Complete business overview\n• Financial projections\n• Market analysis\n• Implementation timeline\n• Resource requirements\n• Risk assessment\n\nCheck your downloads folder in a few moments.');
+        }
+
+        function shareWithMentor() {
+            alert('👩‍💼 Share with Mentor\n\nYour business plan has been shared with our mentor network!\n\nWhat happens next:\n• Mentors will review your plan within 48 hours\n• You\'ll receive feedback and suggestions\n• Schedule a 1-on-1 consultation\n• Get personalized guidance for your business\n\nYou\'ll be notified when a mentor responds.');
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.add('hidden');
+            document.getElementById(modalId).classList.remove('flex');
+        }
+
+        // Close modals when clicking outside
+        window.onclick = function(event) {
+            const modals = ['businessPlanModal', 'generatedPlanModal'];
+            modals.forEach(modalId => {
+                const modal = document.getElementById(modalId);
+                if (event.target === modal) {
+                    closeModal(modalId);
+                }
+            });
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98bb1a8fb73759ee',t:'MTc1OTk4MzgxOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
